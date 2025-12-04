@@ -1,0 +1,17 @@
+{
+  // Anti Team Flash Configuration
+  "Main": {
+    // Enable or disable the plugin
+    "Enabled": true,
+    
+    // Whether to blind the thrower of the flash
+    // true: The player who threw the flash will still be blinded by their own flash
+    // false: The player who threw the flash will NOT be blinded by their own flash
+    "FlashOwner": true,
+    
+    // Access permission required to get anti-flash protection
+    // Leave blank "" for public access (everyone gets protection)
+    // Example: "antiteamflash.vip" - only players with this permission get protection
+    "AccessPermission": ""
+  }
+}

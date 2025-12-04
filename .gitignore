@@ -1,0 +1,28 @@
+# Build output
+build/
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Packages
+*.nupkg
+
+# Zip files
+*.zip
